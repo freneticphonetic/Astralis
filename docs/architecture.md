@@ -1,9 +1,9 @@
 # Compiler/Runtime Architecture (seed0 reality check)
 
 ## What exists today
-- **Lexer (`src/seed0/lexer.*`)** — whitespace-aware, produces indentation via `col` to drive block parsing.
-- **Parser (`src/seed0/parser.*`)** — builds a concrete AST for Core v0 statements (ifs/loops/repeat/define/call/etc.).
-- **Interpreter (`src/seed0/interp.*`, `runtime.*`, `value.*`)** — eager, tree-walk execution with an `Env` stack for functions and locals.
+- **Lexer (`bootstrap/seed0/lexer.*`)** — whitespace-aware, produces indentation via `col` to drive block parsing.
+- **Parser (`bootstrap/seed0/parser.*`)** — builds a concrete AST for Core v0 statements (ifs/loops/repeat/define/call/etc.).
+- **Interpreter (`bootstrap/seed0/interp.*`, `runtime.*`, `value.*`)** — eager, tree-walk execution with an `Env` stack for functions and locals.
 
 The AST and runtime types are intentionally simple: values are tagged unions (null, bool, int, string, list stub), and functions capture a `Block` plus parameters.
 

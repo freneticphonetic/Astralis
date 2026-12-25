@@ -9,18 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: build seed0
-        run: |
-          cd src/seed0
-          make
-
-      - name: run examples
-        run: |
-          cd src/seed0
-          ./astralis ../../examples/hello.astr
-          ./astralis ../../examples/vars.astr < ../../examples/vars.in
-
-      - name: regression suite
-        run: |
-          tools/run_examples.sh
+      - name: Build and regression tests
+        run: make test
+      - name: C importer regression
+        run: make test-import

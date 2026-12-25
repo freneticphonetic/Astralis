@@ -2,7 +2,7 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-BIN="$REPO_ROOT/src/seed0/astralis"
+BIN="$REPO_ROOT/bootstrap/seed0/astralis"
 EXAMPLE_DIR="$REPO_ROOT/examples"
 
 if [ ! -x "$BIN" ]; then

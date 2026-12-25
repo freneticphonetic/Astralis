@@ -2,7 +2,7 @@
 
 ## Regression runner
 
-`run_examples.sh` executes every `.astr` program in `examples/` (skipping files with a matching `.skip` flag), feeds optional `.in` input files, and diffs outputs against the expected `.out` snapshots. Run it from the repo root after building `src/seed0/astralis`.
+`run_examples.sh` executes every `.astr` program in `examples/` (skipping files with a matching `.skip` flag), feeds optional `.in` input files, and diffs outputs against the expected `.out` snapshots. Run it from the repo root after building `bootstrap/seed0/astralis`.
 
 ## `astrac c-import`
 

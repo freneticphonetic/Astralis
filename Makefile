@@ -1,7 +1,7 @@
-SEED0_DIR := src/seed0
+SEED0_DIR := bootstrap/seed0
 BIN := $(SEED0_DIR)/astralis
 
-.PHONY: all seed0 examples clean
+.PHONY: all seed0 examples clean test test-import
 
 all: seed0
 
@@ -13,3 +13,8 @@ examples: seed0
 
 clean:
 	$(MAKE) -C $(SEED0_DIR) clean
+
+test: examples
+
+test-import:
+	bash tools/test_c_import.sh

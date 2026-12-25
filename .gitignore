@@ -1,8 +1,8 @@
 # build outputs
-src/seed0/astralis
-src/seed0/*.o
-src/seed0/*.d
-src/seed0/build/
+bootstrap/seed0/astralis
+bootstrap/seed0/*.o
+bootstrap/seed0/*.d
+bootstrap/seed0/build/
 *.asm
 *.o
 *.out
